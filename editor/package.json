@@ -1,0 +1,28 @@
+{
+  "name": "blyx-base64-size",
+  "displayName": "Base64 Size for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Calculate the number of padded Base64 characters required for a known payload byte count.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/base64_size.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-base64-size.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

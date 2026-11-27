@@ -1,0 +1,12 @@
+{
+  "base64_size": {
+    "prefix": "base64_size",
+    "body": "base64_size(${1:bytes})",
+    "description": "Base64 Size \u00b7 Calculate the number of padded Base64 characters required for a known payload byte count."
+  },
+  "Import base64_size": {
+    "prefix": "use_base64_size",
+    "body": "use vendor::base64_size::base64_size;",
+    "description": "Import the installed Base64 Size module"
+  }
+}
